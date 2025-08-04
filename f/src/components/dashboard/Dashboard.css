@@ -1,0 +1,228 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: Sans-Serif;
+}
+
+/* Container */
+.dashboard-container-d1 {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Title */
+.dashboard-title-d1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* Logout Button */
+.dashboard-logout-d1 {
+  background: #ff4d4d;
+  border: none;
+  padding: 8px 14px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  float: right;
+}
+.dashboard-logout-d1:hover {
+  background: #e60000;
+}
+
+/* Search Form */
+.filter-section-d1 {
+  margin: 20px 0;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap; /* Mobile এ নিচে নামবে */
+}
+.filter-section-d1 input[type="date"] {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  flex: 1; /* Mobile এ full width */
+  min-width: 140px;
+  width: 95% !important;
+}
+.filter-section-d1 button {
+  padding: 8px 14px;
+  background: #007bff;
+  border: none;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.filter-section-d1 button:hover {
+  background: #0056b3;
+}
+
+/* Table container */
+.tablePerent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: auto; /* Mobile এ scroll হবে */
+}
+
+/* Data Table */
+.data-table-d1 {
+  width: 95%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  margin: 100px auto;
+  min-width: 600px; /* ছোট হলে scroll */
+}
+.data-table-d1 th,
+.data-table-d1 td {
+  border: 1px solid #ccc;
+  padding: 6px;
+  text-align: center;
+  font-size: 12px;
+}
+.data-table-d1 th {
+  background-color: #f4f4f4;
+  font-weight: bold;
+}
+.highlight-d1 {
+  background-color: #fff3cd;
+  border-left: 4px solid orange;
+}
+
+/* Update Button in Table */
+.data-table-d1 button,
+.LinkButton {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 7px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 10px;
+}
+.data-table-d1 button:hover {
+  background: #218838;
+}
+
+/* Modal (Popup Form) */
+.modal-d1 {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 60% !important;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+.modal-content-d1 {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  min-width: 130%;
+  box-shadow: 0px 2px 10px rgba(0,0,0,0.3);
+}
+.modal-content-d1 h3 {
+  margin-bottom: 10px;
+  text-align: center;
+}
+.modal-content-d1 input {
+  display: block;
+  width: 90%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin: 0 auto 8px;
+}
+.modal-buttons-d1 {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap; /* Mobile এ নিচে নামবে */
+  gap: 10px;
+}
+.modal-buttons-d1 button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.modal-buttons-d1 button[type="submit"] {
+  background: #28a745;
+  color: white;
+}
+.modal-buttons-d1 button[type="submit"]:hover {
+  background: #218838;
+}
+.modal-buttons-d1 button[type="button"] {
+  background: #6c757d;
+  color: white;
+}
+.modal-buttons-d1 button[type="button"]:hover {
+  background: #5a6268;
+}
+
+.LinkButton {
+  text-decoration: none;
+  padding: 10px;
+  font-size: 12px;
+}
+.LinkButton:hover {
+  background: #081a03;
+}
+
+/* ------------------- Responsive ------------------- */
+
+/* Tablet and smaller */
+@media (max-width: 992px) {
+  .dashboard-container-d1 {
+    padding: 10px;
+  }
+  .data-table-d1 {
+    width: 100%;
+    margin: 20px auto;
+    font-size: 11px;
+  }
+  .data-table-d1 th, .data-table-d1 td {
+    padding: 5px;
+  }
+  .modal-content-d1 {
+    min-width: 90%;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 600px) {
+  .dashboard-title-d1 {
+    font-size: 18px;
+  }
+  .dashboard-logout-d1 {
+    float: none;
+    display: block;
+    margin: 10px auto;
+  }
+  .filter-section-d1 {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .filter-section-d1 input[type="date"],
+  .filter-section-d1 button {
+    width: 100%;
+  }
+  .data-table-d1 {
+    font-size: 10px;
+    min-width: unset; /* Mobile এ টেবিল shrink হবে */
+  }
+  .modal-content-d1 {
+    min-width: 100%;
+    padding: 15px;
+  }
+  .modal-buttons-d1 {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
